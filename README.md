@@ -6,6 +6,8 @@ A contract can be upgraded in place. If version 1 is `set_band(floor: u32, ceili
 
 Knob Swap reads both interfaces from their Wasm, pairs arguments by name, reports the swap, and rewrites the old positional list `[2, 9]` to `[9, 2]`.
 
+[Watch the demo video](https://github.com/vicarious-stack/stellar-knob-swap/releases/tag/demo-walkthrough) (1:56, captioned MP4).
+
 ## Who it is for
 
 Developers and reviewers who upgrade a Soroban contract that other code calls **by position**: the JavaScript SDK's `Contract.call`, `invoke_contract` from another contract, or a client generated from the old spec. The Stellar CLI passes arguments by name, so calls made with it are not affected.

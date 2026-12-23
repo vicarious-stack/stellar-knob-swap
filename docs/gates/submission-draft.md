@@ -10,7 +10,7 @@ Paste into DoraHacks. The entrant reviews team details and presses Submit.
 | Source | https://github.com/vicarious-stack/stellar-knob-swap |
 | Stack | TypeScript, Stellar JavaScript SDK 17.4.0, Soroban SDK 30, Node |
 | Run instructions | Node 22.12+. `npm ci` then `npm run demo`. Live check: `npm run verify:testnet`. No environment variables needed. |
-| Demo video | Optional under event rules. None. |
+| Demo video | [Captioned demo video](https://github.com/vicarious-stack/stellar-knob-swap/releases/tag/demo-walkthrough) |
 
 ## Description
 
