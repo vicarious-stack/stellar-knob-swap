@@ -1,0 +1,5 @@
+node_modules/
+contracts/target/
+**/test_snapshots/
+.env
+.env.*

@@ -1,0 +1,14 @@
+[workspace]
+resolver = "2"
+members = ["before", "after"]
+
+[workspace.dependencies]
+soroban-sdk = "=30.0.0"
+
+[profile.release]
+opt-level = "z"
+overflow-checks = true
+strip = "symbols"
+lto = true
+codegen-units = 1
+panic = "abort"

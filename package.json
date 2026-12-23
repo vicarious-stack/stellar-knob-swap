@@ -1,0 +1,28 @@
+{
+  "name": "stellar-knob-swap",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Finds Soroban contract arguments that silently traded positions between two interface versions",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "demo": "node --experimental-strip-types src/cli.ts --before fixtures/before.wasm --after fixtures/after.wasm --args set_band=[2,9] --report-only",
+    "compare": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test --test-reporter=spec \"tests/*.test.ts\"",
+    "check": "tsc --noEmit && npm test",
+    "verify:testnet": "node --experimental-strip-types scripts/verify-testnet-proof.mjs"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "17.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "typescript": "5.9.3"
+  },
+  "overrides": {
+    "axios": "1.23.0"
+  }
+}

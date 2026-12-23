@@ -1,0 +1,41 @@
+{
+  "network": "Stellar Testnet",
+  "sourceAccount": "GBH4HNKMJFEHQMSE7BDXZ42DD6AWNHNUE6DKBAUNRXPBLEQ6ANBUXG7G",
+  "contracts": {
+    "before": {
+      "contractId": "CDPG5MWDEEU5QAW23LCY6PECXFYKHPOA5F7N5TBZK5BCA3LFIHNGSRFA",
+      "wasmSha256": "1a402470dcd3bd53b7aae08ca6a25e4c787469985d3d7f293796c7ead558853c",
+      "uploadTransaction": "c044839ef2f6bbe42fd8c9c61996bffaec8023586a07bce5f77e8e6f9fa3a11a",
+      "deployTransaction": "2ba0716f4cabb5a6d781055fe2c17a08cc457b89747992bd27208d583608c3e0"
+    },
+    "after": {
+      "contractId": "CDYUY6BSPL2TGWGPYTFVGASGWVCF2MDD2JEX4D4PYGRSLUXI54N4WJRP",
+      "wasmSha256": "db6fa64e0b18f59ed0bf0f6afaab98d47c2d83f19d24079336f400c254162e9d",
+      "uploadTransaction": "2d7e86fb5eb78409c53468900ea581ed513d23714e66b41c1b03dd0bfe68d8c0",
+      "deployTransaction": "3720aef2cbd8086a788cb597517a77fb10ab3e64ba06d8c1241494de2aae27c0"
+    }
+  },
+  "positionalCalls": [
+    {
+      "what": "Original caller against the original interface",
+      "contract": "before",
+      "args": [2, 9],
+      "returns": { "floor": 2, "ceiling": 9 },
+      "transaction": "2ee109e71c4c1f32b51203584a7591f9242b07a4704c1757353b5fb9495a8723"
+    },
+    {
+      "what": "Unchanged caller against the upgraded interface: accepted, values exchanged",
+      "contract": "after",
+      "args": [2, 9],
+      "returns": { "floor": 9, "ceiling": 2 },
+      "transaction": "a3a68c39b9039022bc27a75e1cf4af6d91cde6f453ba0bcce79d7828bfcc1909"
+    },
+    {
+      "what": "Caller using the list knob-swap produced",
+      "contract": "after",
+      "args": [9, 2],
+      "returns": { "floor": 2, "ceiling": 9 },
+      "transaction": "01130d1b678aaf3144b0ae207f414315f53cdd26b5e3be28da3a1d2b5229596f"
+    }
+  ]
+}

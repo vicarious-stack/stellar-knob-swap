@@ -1,3 +1,5 @@
+> **Historical record, not the current state.** This report describes an earlier attempt whose source was lost. The code in this repository is a separate, later build; see the [README](../../README.md).
+
 # P07 · Knob Swap · Stop report
 
 ## Status
